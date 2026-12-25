@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t">
+  <title id="t">LN Karunyaa. I build AI systems, then check their work.</title>
+  <style>
+    text { font-family: Georgia, 'Times New Roman', serif; fill: #E4F0E9; }
+    .mark { transform-box: fill-box; transform-origin: left center; animation: sweep .9s .5s ease-out both; }
+    .tick { stroke-dasharray: 150; animation: draw .5s 1.4s ease-out both; }
+    @keyframes sweep { from { transform: scaleX(0); } }
+    @keyframes draw { from { stroke-dashoffset: 150; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .mark, .tick { animation: none; } }
+  </style>
+  <rect width="1200" height="340" rx="14" fill="#12302A"/>
+  <text x="70" y="165" font-size="112" textLength="650" lengthAdjust="spacingAndGlyphs">LN Karunyaa</text>
+  <path class="mark" d="M568 217 L935 211 L941 267 L562 272 Z" fill="#8A2C56"/>
+  <text x="72" y="257" font-size="44" textLength="478" lengthAdjust="spacingAndGlyphs">I build AI systems, then</text>
+  <text x="578" y="257" font-size="44" textLength="346" lengthAdjust="spacingAndGlyphs">check their work.</text>
+  <path class="tick" d="M978 240 L1002 266 L1056 190" fill="none" stroke="#F58DB2" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

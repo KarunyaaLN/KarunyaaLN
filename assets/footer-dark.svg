@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" role="img" aria-label="Every claim deserves a second look.">
+  <rect width="1200" height="120" rx="14" fill="#12302A"/>
+  <path d="M622 38 L872 34 L877 82 L617 86 Z" fill="#8A2C56"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#E4F0E9">
+    <text x="322" y="72" textLength="284" lengthAdjust="spacingAndGlyphs">Every claim deserves</text>
+    <text x="630" y="72" textLength="234" lengthAdjust="spacingAndGlyphs">a second look.</text>
+  </g>
+</svg>
